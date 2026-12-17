@@ -141,7 +141,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.1; lett
 /* Default state sits over the dark hero → light text */
 .brand { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; color: #f4efe4; letter-spacing: -0.02em; transition: color .3s; }
 .brand:hover { color: #fff; text-decoration: none; }
-.brand span { color: var(--copper-soft); }
 .nav-links { display: flex; gap: 4px; }
 .nav-links a {
   position: relative; padding: 8px 14px; border-radius: 8px;
@@ -156,7 +155,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.1; lett
 .nav-links a:hover::after { transform: scaleX(1); }
 /* Scrolled onto the light body → dark text */
 .topbar.scrolled .brand { color: var(--ink); }
-.topbar.scrolled .brand span { color: var(--copper); }
 .topbar.scrolled .brand:hover { color: var(--viridian); }
 .topbar.scrolled .nav-links a { color: var(--ink-soft); }
 .topbar.scrolled .nav-links a:hover { color: var(--ink); }
@@ -216,7 +214,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.1; lett
 .hero-name .line { display: block; overflow: hidden; padding: 0.08em 0.08em 0.16em; margin: -0.08em -0.08em -0.16em; }
 .hero-name .line > span { display: inline-block; transform: translateY(110%); animation: riseIn 1s var(--ease) forwards; will-change: transform; }
 .hero-name .line:nth-child(2) > span { animation-delay: .12s; }
-.hero-name em { font-style: italic; font-weight: 400; color: var(--copper-soft); }
+.hero-name em { font-style: inherit; font-weight: inherit; color: inherit; }
 @keyframes riseIn { to { transform: translateY(0); } }
 
 .hero-creds {
@@ -459,7 +457,7 @@ footer a { color: var(--copper-soft); }
 <!-- HEADER -->
 <header class="topbar" id="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="#top">Sameer Reddy <span>Marri</span></a>
+    <a class="brand" href="#top">Sameer Reddy Marri</a>
     <nav class="nav-links">
       <a href="#about">About</a>
       <a href="#career">Career</a>
@@ -478,12 +476,12 @@ footer a { color: var(--copper-soft); }
       <span class="hero-status"><span class="dot"></span> Open to Medicinal Chemistry, Synthetic Chemistry &amp; Process Chemistry roles</span>
       <h1 class="hero-name">
         <span class="line"><span>Dr. Sameer</span></span>
-        <span class="line"><span><em>Reddy Marri</em></span></span>
+        <span class="line"><span>Reddy Marri</span></span>
       </h1>
       <p class="hero-creds">Ph.D. · MRSC · CSci</p>
-      <p class="hero-role">Lead Medicinal Chemist · <b>Boston University Center for Molecular Discovery</b></p>
+      <p class="hero-role">Postdoctoral Research Associate · <b>Boston University Center for Molecular Discovery</b></p>
       <p class="hero-summary">
-        Synthetic and medicinal chemist with 8+ years across hit-to-lead, multi-step synthesis, scale-up, and chemical biology — five of them in pharmaceutical CRO discovery. I design routes, build photoaffinity probes for target ID, and rescue chemistry that has stalled.
+        Synthetic and medicinal chemist with 8+ years across hit-to-lead, multi-step synthesis, scale-up, and chemical biology. I design routes, build photoaffinity probes for target ID, and rescue chemistry that has stalled.
       </p>
       <div class="hero-actions">
         <a href="resume.html" target="_blank" class="btn btn-primary">View Résumé
@@ -509,9 +507,9 @@ footer a { color: var(--copper-soft); }
   <div class="wrap">
     <div class="stat-grid">
       <div class="stat reveal-scale"><div class="num" data-count="8" data-suffix="+">0</div><div class="lbl">Years in drug discovery</div></div>
-      <div class="stat reveal-scale" data-delay="1"><div class="num" data-count="17">0</div><div class="lbl">Peer-reviewed publications</div></div>
-      <div class="stat reveal-scale" data-delay="2"><div class="num" data-count="295" data-suffix="+">0</div><div class="lbl">Citations · h-index 11</div></div>
-      <div class="stat reveal-scale" data-delay="3"><div class="num phrase">Multistep Synthesis, Natural Product &amp; Route Scouting</div><div class="lbl">Hands-on experience across CRO and academic programs</div></div>
+      <div class="stat reveal-scale" data-delay="1"><div class="num" data-count="13">0</div><div class="lbl">Peer-reviewed publications</div></div>
+      <div class="stat reveal-scale" data-delay="2"><div class="num" data-count="309">0</div><div class="lbl">Citations · h-index 12</div></div>
+      <div class="stat reveal-scale" data-delay="3"><div class="num phrase">Multistep Synthesis, Natural Product &amp; Route Scouting</div><div class="lbl">Hands-on experience across academic and discovery programs</div></div>
     </div>
   </div>
 </div>
@@ -524,12 +522,11 @@ footer a { color: var(--copper-soft); }
         <div class="eyebrow" style="margin-bottom:20px;">About</div>
         <p class="about-lead">From a Hyderabad organic chemistry bench to <strong>Boston discovery chemistry</strong> — synthesis that moves molecules from idea to multigram reality.</p>
         <div class="about-body">
-          <p>I'm a medicinal chemistry–oriented synthetic organic chemist. At Boston University's Center for Molecular Discovery, under Dr. Lauren Brown, I lead synthesis across three concurrent infectious-disease programs — designing multi-step routes, building photoaffinity and fluorescent probes, and applying structure–activity relationship (SAR) analysis toward preclinical milestones. I'm also the lab's go-to resource for troubleshooting chemistry that has stalled.</p>
-          <p>Before academia I spent five years delivering client-specified multi-step synthesis and scale-up chemistry at two pharmaceutical CROs — Piramal Discovery Solutions and Sai Life Sciences — working both single-FTE and multi-FTE programs in oncology, CNS, and anti-infective therapeutic areas. That work meant collaborating daily with international, cross-functional teams — global pharma clients, process and analytical groups, and project managers spanning time zones — an environment that carried through into my current cross-continental academic collaboration.</p>
+          <p>I'm a medicinal chemistry–oriented synthetic organic chemist. At Boston University's Center for Molecular Discovery, I work under <a href="https://www.bu.edu/cmd/about-the-bu-cmd/personnel/staff/" target="_blank" rel="noopener">Dr. Lauren E. Brown</a> on three infectious-disease projects: broad-spectrum Leishmania inhibitors, orthopoxvirus inhibitors, and fungal-selective Hsp90 inhibitors. My work covers multi-step routes, photoaffinity and fluorescent probes, and structure–activity relationship (SAR) analysis.</p>
           <p>I'm also an active learner of AI-assisted programming, building small Python tools to automate cheminformatics pipeline work — document-to-data conversion, file-format utilities, and lab workflow scripting. See these projects on <a href="https://github.com/sameer24688-jpg" target="_blank">GitHub</a>.</p>
         </div>
         <div class="about-tags">
-          <span>Hit-to-Lead</span><span>Multi-step Synthesis</span><span>Route Scouting</span><span>Probe Design</span><span>Scale-up</span><span>Chemical Biology</span><span>Cross-Functional &amp; International Teams</span><span>AI-Assisted Programming</span>
+          <span>Hit-to-Lead</span><span>Multi-step Synthesis</span><span>Route Scouting</span><span>Probe Design</span><span>Scale-up</span><span>Chemical Biology</span><span>AI-Assisted Programming</span>
         </div>
       </div>
       <div class="about-card reveal-right" data-delay="2">
@@ -538,8 +535,6 @@ footer a { color: var(--copper-soft); }
         <div class="fact-row"><span class="k">Institution</span><span class="v">BU · CMD · Brown Lab</span></div>
         <div class="fact-row"><span class="k">Based in</span><span class="v">Boston, MA · Open to relocation</span></div>
         <div class="fact-row"><span class="k">Doctorate</span><span class="v">Ph.D. Chemistry (2014–2020)</span></div>
-        <div class="fact-row"><span class="k">CRO experience</span><span class="v">5 yrs · Piramal &amp; Sai Life Sciences</span></div>
-        <div class="fact-row"><span class="k">Program scope</span><span class="v">Single- &amp; Multi-FTE · Discovery to Scale-up</span></div>
       </div>
     </div>
   </div>
@@ -550,8 +545,8 @@ footer a { color: var(--copper-soft); }
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="eyebrow">Career &amp; Education</div>
-      <h2>Three programs, one <em>infectious-disease</em> mission</h2>
-      <p>A path across bench, CRO, and lab — from organic methodology and heterocyclic chemistry to CRO process chemistry and academic chemical biology.</p>
+      <h2>Postdoctoral work on <em>three infectious-disease</em> projects</h2>
+      <p>From heterocyclic methodology during the Ph.D. to chemical biology at Boston University.</p>
     </div>
     <div class="career-columns">
       <div class="career-col career reveal-left">
@@ -560,15 +555,9 @@ footer a { color: var(--copper-soft); }
           <div class="tl-item">
             <div class="tl-node"><img src="assets/logos/boston-university.svg" alt="BU"></div>
             <div class="tl-date">2023 — Present</div>
-            <h3>Postdoctoral Research Associate — Lead Medicinal Chemist</h3>
+            <h3>Postdoctoral Research Associate</h3>
             <div class="tl-org"><a href="https://www.bu.edu/cmd/about-the-bu-cmd/personnel/staff/" target="_blank" rel="noopener">Boston University · Center for Molecular Discovery</a> · Brown Lab</div>
             <div class="tl-loc">Boston, MA</div>
-            <p class="tl-tagline">Three programs, one infectious-disease mission.</p>
-            <ul>
-              <li>Lead synthetic chemist across three concurrent infectious-disease programs</li>
-              <li>Photoaffinity &amp; fluorescent probe design for chemoproteomic target ID</li>
-              <li>Route redesign and troubleshooting to restore progress on stalled programs</li>
-            </ul>
             <span class="tl-tag">Current Role</span>
           </div>
           <div class="tl-item">
@@ -577,11 +566,6 @@ footer a { color: var(--copper-soft); }
             <h3>Research Scientist — Discovery &amp; Scale-Up Chemistry</h3>
             <div class="tl-org">Sai Life Sciences</div>
             <div class="tl-loc">Hyderabad, India</div>
-            <ul>
-              <li>8–13 step routes, milligram to multigram delivery for global pharma partners</li>
-              <li>Delivered multiple confidential client campaigns on schedule</li>
-              <li>Process optimisation that removed a scale-up impurity and improved yield</li>
-            </ul>
             <span class="tl-tag">Outstanding Contributor Award, 2021</span>
           </div>
           <div class="tl-item">
@@ -590,10 +574,6 @@ footer a { color: var(--copper-soft); }
             <h3>Research Scientist — Discovery Chemistry</h3>
             <div class="tl-org">Piramal Discovery Solutions</div>
             <div class="tl-loc">Ahmedabad, India</div>
-            <ul>
-              <li>Oncology, CNS, and anti-infective programs; ≥95% purity targets</li>
-              <li>20–30% yield gains through systematic route optimisation</li>
-            </ul>
           </div>
         </div>
       </div>
@@ -606,14 +586,11 @@ footer a { color: var(--copper-soft); }
             <h3>Ph.D. — Chemistry</h3>
             <div class="tl-org">Central University of Gujarat</div>
             <div class="tl-loc">Gandhinagar, India</div>
-            <p class="tl-tagline"><b>Thesis:</b> Novel polyheterocyclic spiro compounds via azomethine ylide [3+2] cycloaddition; recyclable nanocatalysis (graphene oxide, ZnO, Fe₃O₄)</p>
+            <p class="tl-tagline"><b>Thesis:</b> Development of Strategies for the Synthesis of Novel Poly Heterocyclic Spiro Molecules via 1,3-Dipolar Cycloaddition of Azomethine Ylides</p>
             <ul>
-              <li>Catalyst-free azomethine ylide [3+2] cycloadditions giving polyheterocyclic spiro-pyrrolidinyl indenoquinoxalines</li>
-              <li>Graphene oxide (0.50 wt%) as a recyclable catalyst for aqueous 1,3-dipolar cycloadditions, demonstrated at gram scale</li>
-              <li>ZnO nanoparticles for di-spiroindolizidine bis-oxindole synthesis with high regio- and diastereoselectivity</li>
-              <li>DST-SERB funded enantioselective synthesis of a butenolide natural product (2014–2016)</li>
+              <li><b>Total synthesis project:</b> butanolide natural products</li>
             </ul>
-            <div class="tl-loc"><b>Advisor:</b> <a href="https://www.jnu.ac.in/content/chowhan" target="_blank" rel="noopener">Dr. L. Raju Chowhan</a>, Associate Professor, School of Physical Sciences, Jawaharlal Nehru University, New Delhi</div>
+            <div class="tl-loc"><b>Advisor:</b> <a href="https://sites.google.com/site/drrajuchowhan/group?authuser=0" target="_blank" rel="noopener">Dr. L. Raju Chowhan</a>, Associate Professor, School of Physical Sciences, Jawaharlal Nehru University, New Delhi</div>
           </div>
           <div class="tl-item">
             <div class="tl-node"><img src="assets/logos/osmania.png" alt="Osmania"></div>
@@ -656,7 +633,7 @@ footer a { color: var(--copper-soft); }
       <h2>Publications &amp; <em>impact</em></h2>
     </div>
     <p class="pub-quote reveal-scale">
-      <strong>17</strong> peer-reviewed outputs · <strong>295+</strong> citations · <strong>h-index 11</strong>.<br>Methodology in heterocycle construction and recyclable catalysis.
+      <strong>13</strong> peer-reviewed articles · <strong>309</strong> citations · <strong>h-index 12</strong> (Google Scholar).<br>Methodology in heterocycle construction and recyclable catalysis.
     </p>
     <div class="pub-list">
       <div class="pub-item reveal-left">
@@ -681,7 +658,7 @@ footer a { color: var(--copper-soft); }
         <div class="pub-yr">'19</div>
         <div class="pub-logo springer" title="Springer"><span class="mark">ECL</span></div>
         <div>
-          <h3>ZnO nanoparticles for di-spiroindolizidine bisoxindoles in aqueous medium <span class="pub-note">32 citations</span></h3>
+          <h3>ZnO nanoparticles for di-spiroindolizidine bisoxindoles in aqueous medium <span class="pub-note">34 citations</span></h3>
           <div class="pub-jr">Environmental Chemistry Letters · Springer</div>
         </div>
         <a class="pub-doi" href="https://doi.org/10.1007/s10311-018-0772-5" target="_blank">doi ↗</a>
@@ -691,7 +668,7 @@ footer a { color: var(--copper-soft); }
         <div class="pub-logo" title="Royal Society of Chemistry"><img src="assets/logos/rsc.svg" alt="RSC"></div>
         <div>
           <h3>Graphene oxide as a recyclable catalyst for azomethine ylide 1,3-dipolar cycloaddition <span class="pub-note">Synfacts highlight</span></h3>
-          <div class="pub-jr">RSC Advances · Royal Society of Chemistry · 50 citations</div>
+          <div class="pub-jr">RSC Advances · Royal Society of Chemistry · 53 citations</div>
         </div>
         <a class="pub-doi" href="https://doi.org/10.1039/C8RA06714G" target="_blank">doi ↗</a>
       </div>
@@ -699,7 +676,7 @@ footer a { color: var(--copper-soft); }
         <div class="pub-yr">'18</div>
         <div class="pub-logo elsevier" title="Elsevier"><span class="mark">TL</span></div>
         <div>
-          <h3>Regio- and diastereoselective synthesis of novel spiro-pyrrolidinylindenoquinoxalines <span class="pub-note">42 citations</span></h3>
+          <h3>Regio- and diastereoselective synthesis of novel spiro-pyrrolidinylindenoquinoxalines <span class="pub-note">43 citations</span></h3>
           <div class="pub-jr">Tetrahedron Letters · Elsevier</div>
         </div>
         <a class="pub-doi" href="https://doi.org/10.1016/j.tetlet.2018.02.067" target="_blank">doi ↗</a>
